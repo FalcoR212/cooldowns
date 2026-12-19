@@ -1,0 +1,11 @@
+# Cooldown in secondi. 0 = disattivato.
+cooldowns:
+  mace: 10
+  lunge-1: 10
+  lunge-2: 15
+  lunge-3: 20
+
+# %time% = tempo rimanente (es. "4.5s")
+messages:
+  mace-cooldown: "&cLa Mace è in cooldown! &e%time% &crimanenti."
+  lunge-cooldown: "&cIl Lunge è in cooldown! &e%time% &crimanenti."

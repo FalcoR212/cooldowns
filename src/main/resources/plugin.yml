@@ -1,0 +1,17 @@
+name: SmpCooldowns
+version: '${project.version}'
+main: it.smp.cooldowns.SmpCooldowns
+api-version: '1.21.11'
+description: Cooldown per Mace e per il Lunge delle Spear
+commands:
+  smpcooldowns:
+    description: Ricarica la configurazione
+    usage: /smpcooldowns reload
+    aliases: [smpcd]
+    permission: smpcooldowns.admin
+permissions:
+  smpcooldowns.admin:
+    default: op
+  smpcooldowns.bypass:
+    description: Ignora tutti i cooldown
+    default: false
